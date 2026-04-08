@@ -1,0 +1,6 @@
+[
+  { "label": "YouTube",     "handle": "@HomeStackHQ",  "url": "https://youtube.com/@HomeStackHQ" },
+  { "label": "TikTok",      "handle": "@homestackhq",  "url": "https://www.tiktok.com/@homestackhq" },
+  { "label": "Instagram",   "handle": "@homestackhq",  "url": "https://www.instagram.com/homestackhq/" },
+  { "label": "GitHub {Coming Soon}",      "handle": "/homestack",  "url": "https://github.com/homestack" }
+]
